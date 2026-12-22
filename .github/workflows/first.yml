@@ -16,5 +16,7 @@ jobs:
                 cache: 'npm'
             - name: Install Dependencies
               run: npm ci
+            - name: Run ESLint in App
+              run: npm run lint
             - name: Make Node build
               run: npm run build
