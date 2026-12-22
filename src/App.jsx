@@ -10,6 +10,7 @@ function App() {
     return (
       <>   
       <h1>Welcome to React GitHub Action</h1>
+      <h2>Happy Coding!</h2>
        </> 
     )
 /*  return (
