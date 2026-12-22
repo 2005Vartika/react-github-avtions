@@ -18,5 +18,7 @@ jobs:
               run: npm ci
             - name: Run ESLint in App
               run: npm run lint
+            - name: Run Tests in App
+              run: npm run test
             - name: Make Node build
               run: npm run build
