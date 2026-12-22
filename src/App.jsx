@@ -7,7 +7,13 @@ import './App.css'
 function App() {
   const [count, setCount] = useState(0)
 
-  return (
+    return (
+      <>   
+      <h1>Welcome to React GitHub Action</h1>
+      <h2>Happy Coding!</h2>
+       </> 
+    )
+/*  return (
     <>
       <section id="center">
         <div className="hero">
@@ -116,7 +122,7 @@ function App() {
       <div className="ticks"></div>
       <section id="spacer"></section>
     </>
-  )
+  ) */
 }
 
 export default App
